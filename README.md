@@ -19,6 +19,8 @@ This playtest targets 64-bit Windows with a DirectX 12 graphics card supporting 
 
 ## Your first pull
 
+![The party reaches the market on the village road](images/Village.png)
+
 ![Two patrols converging on the party at Ash at the Gate](images/Patrol02.png)
 
 At the gate, look to either side of the marked guards. Hover over a scout to see which enemies will join it. **Right-click one enemy** to pull its group from up to 36 metres away. Right-click another pack if you want both at once. Move into weapon range to start landing hits. On patrol objectives, kills from any group in the district count.
