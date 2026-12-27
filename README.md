@@ -4,18 +4,18 @@
 
 ![The Vesperfall title screen](images/Title.png)
 
-Lead five heroes through a gothic fantasy campaign. Choose one tank, three damage dealers and a healer from eleven classes. Switch who you control at any time while your other heroes fight alongside you. Finish ten acts to unlock seven independently ranked dungeons.
+Choose one of nine classes and travel alone or bring up to four AI companions. Switch who you control at any time. Finish ten acts to unlock seven independently ranked dungeons.
 
 ## Install the playtest
 
 1. Download **VesperfallSetup.exe** from the [latest release](https://github.com/MalanCobus/DungeonCrawlerHeroes-Release/releases/latest). GitHub's automatically generated source archives contain this page and screenshots.
-2. Run the installer and select **Install**. It installs for the current user under `%LOCALAPPDATA%\Programs\Vesperfall`. The desktop shortcut is optional.
-3. Launch **Vesperfall** from the shortcut or open `DungeonCrawlerHeroes.exe` in that folder. No Unreal Editor or Epic account is needed.
-4. Choose **Begin journey**, pick your five heroes, then choose **Seal company**.
+2. Close Vesperfall, run the installer and select **Install** or **Update**. It includes Microsoft Visual C++ x64 and installs or repairs it automatically when needed. Windows may ask for administrator approval for that step.
+3. Choose **Play Vesperfall**. If setup asks for a restart, restart Windows first. You can launch from Start or the optional desktop shortcut. The game installs under `%LOCALAPPDATA%\Programs\Vesperfall`.
+4. Choose **Begin journey**, pick a class and select **Play solo**, or use **AI on/off** to choose companions.
 
 The installer is unsigned. Windows may display an unknown publisher warning. The release includes a SHA-256 checksum. To compare it, run `Get-FileHash .\VesperfallSetup.exe -Algorithm SHA256` in PowerShell from your download folder.
 
-This playtest targets 64-bit Windows with a DirectX 12 graphics card supporting Shader Model 6 and a mouse and keyboard. Setup uses .NET Framework 4.8. Allow at least 2 GB of free space for installation. If Windows reports a missing Visual C++ runtime, the x64 redistributable is included at `Engine\Extras\Redist\en-us\vc_redist.x64.exe` inside the installed game folder.
+Setup works offline on standard 64-bit Windows 10 (22H2) or Windows 11. Allow 4 GB free for the download and installation. You need a DirectX 12 graphics card with Shader Model 6 and current graphics drivers. No Unreal Editor, Visual Studio or Epic account is required.
 
 ## Your first pull
 
@@ -35,11 +35,12 @@ Open the live map with **M**. Orange lines mark patrol paths. Gold dots show the
 | Left drag, right drag, wheel | Look around, steer your hero and zoom |
 | Right-click | Attack an enemy or interact with an object |
 | Left-click, Tab, B | Select a target, cycle targets and toggle auto-attack |
-| 1–5 | Take control of a hero |
-| Z, X, Q, V, R | Use class abilities |
+| 6–0 | Take control of a hero |
+| 1–5, Q, R, T, Z, X, V, middle mouse | Use class abilities |
+| F5 | Drink a potion when playing without a healer |
 | G, F | Interrupt with one ally, or regroup the party |
-| Ctrl + 1–5 | Lock a healing target while controlling the healer |
-| I, T, H | Inspect gear, spend talents and cycle combat meters |
+| Ctrl + 6–0 | Lock a healing target while controlling the healer |
+| I, N, H | Inspect gear, spend talents and cycle combat meters |
 | M, Escape | Open the map or pause |
 
 Choose **Keybindings** on the title screen or in the pause menu. Pick an action, press a key or mouse button, resolve any conflict, then select **Save & close**.
